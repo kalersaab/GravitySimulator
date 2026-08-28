@@ -3,10 +3,8 @@ project(GravitySimulator)
 
 set(CMAKE_CXX_STANDARD 20)
 
-# Absolute path to SFMLConfig.cmake
-set(SFML_DIR "C:/SFML-2.6.2/lib/cmake/SFML")
-
-find_package(SFML 2.6 COMPONENTS graphics window system REQUIRED)
+# Find SFML package
+find_package(SFML 2.5 COMPONENTS graphics window system REQUIRED)
 
 add_executable(GravitySimulator main.cpp)
 
